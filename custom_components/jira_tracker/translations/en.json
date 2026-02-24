@@ -1,0 +1,39 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Jira",
+        "description": "Configure access to your Jira queue.",
+        "data": {
+          "name": "Name",
+          "base_url": "Jira URL",
+          "email": "Email",
+          "api_token": "API token",
+          "jql": "JQL query",
+          "use_scoped_token": "Use scoped API token",
+          "cloud_id": "Cloud ID (optional)",
+          "verify_ssl": "Verify SSL certificate"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to Jira",
+      "invalid_auth": "Invalid Jira credentials",
+      "invalid_query": "Invalid JQL query",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This Jira account is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Jira Tracker options",
+        "data": {
+          "jql": "JQL query"
+        }
+      }
+    }
+  }
+}

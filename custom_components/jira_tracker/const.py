@@ -12,7 +12,7 @@ CONF_CLOUD_ID = "cloud_id"
 
 DEFAULT_NAME = "Jira Tracker"
 DEFAULT_JQL = "assignee = currentUser() AND resolution = Unresolved ORDER BY updated DESC"
-DEFAULT_SCAN_INTERVAL_MINUTES = 5
+DEFAULT_SCAN_INTERVAL_MINUTES = 15
 
 ATTR_CHANGED_KEYS = "changed_keys"
 ATTR_ISSUES = "issues"
